@@ -1,5 +1,5 @@
 # Cloud_DDoS_Asset_Diversion
-Example on how to divert an DNS asset using the API endpoint
+Example on how to divert a DNS asset using the API endpoint
 
 These 2 Python mini scripts are to show you how you can leverage the new Radware consolidated cloud APIs to divert a DNS to the Cloud DDOS to protect it. The undivert file is to deactivate the cloud diversion once the attack has been terminated.
 
